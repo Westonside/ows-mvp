@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ows-mvp/static/css/main.07a33321.css",
+    "main.js": "/ows-mvp/static/js/main.1cf8f0d4.js",
+    "static/js/453.117b0875.chunk.js": "/ows-mvp/static/js/453.117b0875.chunk.js",
+    "index.html": "/ows-mvp/index.html",
+    "main.07a33321.css.map": "/ows-mvp/static/css/main.07a33321.css.map",
+    "main.1cf8f0d4.js.map": "/ows-mvp/static/js/main.1cf8f0d4.js.map",
+    "453.117b0875.chunk.js.map": "/ows-mvp/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.07a33321.css",
+    "static/js/main.1cf8f0d4.js"
+  ]
+}
